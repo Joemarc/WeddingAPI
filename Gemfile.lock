@@ -397,7 +397,7 @@ GEM
       net-ssh (>= 2.8.0)
       ostruct
     stringio (3.1.9)
-    stripe (10.15.0)
+    stripe (18.0.1)
     thor (1.4.0)
     thruster (0.1.16)
     thruster (0.1.16-aarch64-linux)
@@ -464,7 +464,7 @@ DEPENDENCIES
   rubocop-rails-omakase
   ruby-openai (~> 7.0)
   sidekiq (~> 7.0)
-  stripe (~> 10.0)
+  stripe (~> 18.0)
   thruster
   tzinfo-data
 
